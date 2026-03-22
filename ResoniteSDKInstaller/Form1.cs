@@ -123,8 +123,7 @@ public partial class Form1 : Form
 
     private void button3_Click(object sender, EventArgs e)
     {
-        checkBox1.Checked = true;
-        Unity_Project = "Project"; // Note: This will fail unless "Project" is a real folder
+        Unity_Project = "C:\\"; // Note: This will fail unless "Project" is a real folder
         Project.Text = Unity_Project;
     }
 }

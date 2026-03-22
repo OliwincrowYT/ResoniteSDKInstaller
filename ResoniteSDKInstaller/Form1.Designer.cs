@@ -31,7 +31,6 @@ partial class Form1
     {
         button1 = new System.Windows.Forms.Button();
         label1 = new System.Windows.Forms.Label();
-        checkBox1 = new System.Windows.Forms.CheckBox();
         button2 = new System.Windows.Forms.Button();
         button3 = new System.Windows.Forms.Button();
         Project = new System.Windows.Forms.Label();
@@ -56,17 +55,6 @@ partial class Form1
         label1.Size = new System.Drawing.Size(100, 23);
         label1.TabIndex = 1;
         label1.Text = "Unity Project:";
-        // 
-        // checkBox1
-        // 
-        checkBox1.Checked = true;
-        checkBox1.CheckState = System.Windows.Forms.CheckState.Checked;
-        checkBox1.Location = new System.Drawing.Point(12, 77);
-        checkBox1.Name = "checkBox1";
-        checkBox1.Size = new System.Drawing.Size(77, 24);
-        checkBox1.TabIndex = 2;
-        checkBox1.Text = "Beta";
-        checkBox1.UseVisualStyleBackColor = true;
         // 
         // button2
         // 
@@ -94,7 +82,7 @@ partial class Form1
         Project.Name = "Project";
         Project.Size = new System.Drawing.Size(329, 23);
         Project.TabIndex = 5;
-        Project.Text = "Project";
+        Project.Text = "C:\\";
         // 
         // panel1
         // 
@@ -113,7 +101,6 @@ partial class Form1
         Controls.Add(panel1);
         Controls.Add(button3);
         Controls.Add(button2);
-        Controls.Add(checkBox1);
         Controls.Add(label1);
         Controls.Add(button1);
         Text = "Resonite SDK Installer v0.0.1";
@@ -128,7 +115,6 @@ partial class Form1
     private System.Windows.Forms.Button button3;
 
     private System.Windows.Forms.Label label1;
-    private System.Windows.Forms.CheckBox checkBox1;
 
     private System.Windows.Forms.Button button1;
 
